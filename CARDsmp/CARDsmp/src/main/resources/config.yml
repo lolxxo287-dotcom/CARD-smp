@@ -1,0 +1,15 @@
+# CARDsmp configuration
+
+totem:
+  # Radius (in blocks) around the user where helmets get removed.
+  # Set to -1 to affect EVERY player in the user's world.
+  radius: 15
+  # Also remove the helmet of the player who uses the card?
+  include-self: false
+  # Players in creative/spectator are skipped if true
+  skip-creative: false
+
+messages:
+  used: "&6You used the &eTotem Card&6! Removed &e%count% &6helmet(s)."
+  victim: "&cYour helmet was removed by a Totem Card!"
+  no-permission: "&cYou don't have permission to do that."

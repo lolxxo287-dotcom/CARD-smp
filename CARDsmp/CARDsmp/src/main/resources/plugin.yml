@@ -1,0 +1,20 @@
+name: CARDsmp
+version: '${project.version}'
+main: com.cardsmp.CardSMP
+api-version: '1.21'
+author: CARDsmp
+description: Card items for the CARDsmp server.
+
+commands:
+  card:
+    description: Give yourself or another player a card.
+    usage: /card give <card> [player]
+    permission: cardsmp.give
+
+permissions:
+  cardsmp.give:
+    description: Allows giving cards.
+    default: op
+  cardsmp.use:
+    description: Allows using cards.
+    default: true
